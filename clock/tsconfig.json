@@ -1,0 +1,5 @@
+{
+  "compilerOptions": { "target": "ES2022", "module": "ESNext", "moduleResolution": "bundler", "lib": ["ES2024", "DOM", "DOM.Iterable"], "strict": true, "skipLibCheck": true, "noEmit": true, "isolatedModules": true, "allowImportingTsExtensions": true, "verbatimModuleSyntax": true, "types": ["svelte", "vite/client"] },
+  "include": ["web", "shared"],
+  "contentMappers": [{ "package": "@sveltejs/ts-content-mapper" }]
+}

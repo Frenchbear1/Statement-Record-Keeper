@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "punch-in",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-06-01",
+  "assets": { "directory": "./dist", "binding": "ASSETS", "run_worker_first": ["/api/*"], "not_found_handling": "single-page-application" },
+  "durable_objects": { "bindings": [{ "name": "OFFICE", "class_name": "Office" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Office"] }],
+  // Reached at its workers.dev address. No extra preview addresses.
+  "workers_dev": true,
+  "preview_urls": false,
+  // A setup code typed into the dashboard stays put when a new version goes out.
+  "keep_vars": true,
+  "observability": { "enabled": false },
+  "ratelimits": [{ "name": "LIMIT", "namespace_id": "4701", "simple": { "limit": 600, "period": 60 } }]
+}

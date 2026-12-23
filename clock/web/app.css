@@ -1,0 +1,29 @@
+:root {
+  --ink: #14302b; --soft: #506a64; --line: #cbd9d5; --rule: #dfe9e6; --band: #edf6f0; --spruce: #175244; --deep: #0f3b31; --mark: #ffd363; --mark-soft: #fff4d2; --bad: #a32f23;
+  font-family: "Atkinson Hyperlegible Next Variable", system-ui, sans-serif; font-size: 17px; line-height: 1.42; color: var(--ink); background: #fff; font-variant-numeric: tabular-nums; -webkit-text-size-adjust: 100%; -webkit-tap-highlight-color: transparent;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; overscroll-behavior-y: none; }
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: 1.75rem; line-height: 1.15; letter-spacing: -.02em; }
+h2 { font-size: 1.15rem; }
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+:focus-visible { outline: 3px solid #2f8d77; outline-offset: 2px; }
+.soft { color: var(--soft); } .small { font-size: .92rem; } .bad { color: var(--bad); } .grow { flex: 1; min-width: 0; }
+.wide { width: 100%; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 1.2rem; border-radius: 12px; border: 1.5px solid var(--line); background: #fff; font-weight: 650; }
+.btn.main { background: var(--spruce); border-color: var(--spruce); color: #fff; }
+.btn:active { transform: scale(.985); } .btn:disabled { opacity: .5; }
+.link { border: 0; background: none; padding: .6rem 0; min-height: 44px; color: var(--spruce); font-weight: 650; text-align: left; }
+.field { display: grid; gap: .3rem; font-weight: 650; font-size: .98rem; }
+/* 17px keeps iPhones from zooming in when a box is tapped */
+input, textarea { width: 100%; min-height: 52px; padding: 0 .9rem; border: 1.5px solid #a9bdb7; border-radius: 12px; background: #fff; font-size: 17px; font-weight: 400; min-width: 0; appearance: none; -webkit-appearance: none; }
+input::-webkit-date-and-time-value { text-align: left; }
+.stack { display: grid; gap: 1rem; }
+.screen { max-width: 460px; margin: 0 auto; padding: calc(env(safe-area-inset-top) + 2.2rem) 1.35rem calc(env(safe-area-inset-bottom) + 2rem); min-height: 100dvh; }
+dialog { border: 0; padding: 0; color: inherit; width: 100%; max-width: 460px; margin: auto auto 0; border-radius: 20px 20px 0 0; max-height: 92dvh; overflow: auto; }
+dialog::backdrop { background: #0f3b3180; }
+dialog > div { padding: 1.4rem 1.35rem calc(env(safe-area-inset-bottom) + 1.35rem); display: grid; gap: 1.05rem; }
+@media (min-width: 560px) { dialog { margin: auto; border-radius: 20px; } }
+@media (prefers-reduced-motion: no-preference) { dialog[open] { animation: rise .2s ease-out; } @keyframes rise { from { transform: translateY(40px); } } }

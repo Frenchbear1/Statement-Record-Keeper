@@ -1,0 +1,2 @@
+<script lang="ts">let { size = 40 }: { size?: number } = $props();</script>
+<svg width={size} height={size} viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#175244" /><circle cx="32" cy="32" r="22" fill="#fff" /><rect x="28.500" y="15" width="7" height="20.500" rx="3.500" fill="#175244" /><rect x="28.500" y="28.500" width="17" height="7" rx="3.500" fill="#e6a91c" /></svg>
